@@ -18,9 +18,9 @@ The app listens on a local port on your computer. Only your browser can talk to 
 
 ## Chrome Web Store & Google policies
 
-The Chrome Web Store version is a lightweight integration module that sends media page URLs to Bengal Download Manager, which extracts and muxes streams locally using yt-dlp and FFmpeg. Because Chrome Web Store policies restrict extensions that bundle or ship download-backend binaries, the full-featured extension (with direct stream capture, Aria2 integration, and all media backends enabled) is distributed as an offline package from the GitHub releases page instead.
+Because of Google's policies, the Chrome Web Store extension does not support YouTube. If you want YouTube support, please use the extension from the GitHub release page.
 
-To install on Chrome, Chromium, Edge, or Brave:
+To install fully featured extension on Chrome, Chromium, Edge, or Brave:
 
 1. Download the Chrome/Chromium `.zip` or `.crx` package from the [Latest Release](https://github.com/tazihad/bengal-download-manager/releases/latest).
 2. Extract the ZIP (or load the CRX) and enable **Developer mode** in `chrome://extensions`.
